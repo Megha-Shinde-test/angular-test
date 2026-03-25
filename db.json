@@ -1,0 +1,16 @@
+{
+    "bookmarks": [
+        {
+            "id": 1,
+            "title": "Angular",
+            "url": "https://angular.dev",
+            "tags": [
+                "angular",
+                "docs"
+            ],
+            "notes": "Official docs",
+            "createdAt": "2026-03-25T08:00:00.000Z",
+            "updatedAt": "2026-03-25T08:00:00.000Z"
+        }
+    ]
+}
